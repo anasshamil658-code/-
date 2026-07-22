@@ -1,0 +1,6 @@
+{
+  "name": "مكتبة آشور - عالم المعرفة",
+  "description": "تطبيق جوال متكامل للكتب الإلكترونية باللغة العربية بتصميم مستقبلي فاخر يضم تصنيفات متنوعة وواجهة قراءة تفاعلية ونظام اشتراك مميز.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
